@@ -1,0 +1,64 @@
+{
+  "name": "dsh-balance-hub",
+  "version": "0.2.0",
+  "type": "module",
+  "description": "Multi-platform balance panel for DeepSeek Harness: add any provider by URL + auth + JSON path, see every balance in one place.",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/index.js",
+    "lib/client.js",
+    "cordis.patch.yml",
+    "README.md",
+    "README.zh-CN.md",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "check": "node --check lib/index.js && node --check lib/client.js"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "dsh-bundle",
+    "deepseek-harness",
+    "deepseek",
+    "balance",
+    "billing",
+    "credits",
+    "quota",
+    "volcengine",
+    "openrouter",
+    "moonshot",
+    "siliconflow"
+  ],
+  "author": "YG",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/YG/dsh-balance-hub.git"
+  },
+  "homepage": "https://github.com/YG/dsh-balance-hub#readme",
+  "bugs": {
+    "url": "https://github.com/YG/dsh-balance-hub/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

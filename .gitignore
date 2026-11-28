@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Never commit credentials: the panel reads $DSH_HOME/.credentials.yaml,
+# which lives outside this repo, but a stray copy must never be pushed.
+.env
+.env.*
+.credentials.yaml
+*.credentials.yaml
+balance-hub/
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Build and test leftovers
+coverage/
+*.log
+*.tmp
+*.tgz
